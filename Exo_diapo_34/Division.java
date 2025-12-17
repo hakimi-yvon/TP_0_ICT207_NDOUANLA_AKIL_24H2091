@@ -4,7 +4,7 @@ public class Division {
     //1. Metohode d'instance :
     public void diviser(double a, double b){
         if (b != 0){
-            System.out.printf("%.2f % %.2f = %.3f",a,b,a/b);
+            System.out.printf("%.2f / %.2f = %.3f",a,b,(a/b));
         }else {
             System.out.println("Erreur division par 0 impossible.");
         }
@@ -12,7 +12,7 @@ public class Division {
     //2. Methode de classe
     public static void diviser_staic (double a, double b){
         if (b != 0){
-            System.out.println(a+" % "+b+" = "+(a/b));
+            System.out.println(a+" / "+b+" = "+(a/b));
         }else {
             System.out.println("Erreur, division par 0 impossible.");
         }
