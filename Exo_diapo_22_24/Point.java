@@ -2,15 +2,28 @@ package TP_0_ICT207_KAMGA_MUKAM_CHARLES_24G2128.Exo_diapo_22_24;
 
 public class Point {
     double x,y;
-    Point(double a,double b){
+    Point(double x,double y){
 //        Constructeur avec parametre pour les valeurs entrées.
-        x=a;
-        y=b;
+        this.x=x;
+        this.y=y;
+    }
+    // contructeur de duplication
+    Point(Point P){
+        this.x = P.x;
+        this.y = P.y;
     }
 //    Constructeur par defaut, avec la position au centre (0,0)
     Point(){
         x=0;
         y=0;
+    }
+    //methode d,aaffichage
+    void afficher(){
+        System.out.printf("(%f, %f)",this.x,this.y);
+    }
+    // calcul de la distance
+    double distance (Point P){
+        return  Math.sqrt((this.x-P.x)*(this.x-P.x)+(this.y-P.y)*(this.y-P.y));
     }
 //    Methode de deplaceemtn
     void deplcer(double dx, double dy){
