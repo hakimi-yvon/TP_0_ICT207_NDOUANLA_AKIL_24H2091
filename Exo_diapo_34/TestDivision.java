@@ -12,5 +12,6 @@ public class TestDivision  {
         // cas 2 utilisation de la methode static :
         System.out.println("\nTest statique : ");
         Division.diviser_staic(nb1,nb2);
+        System.out.println("\n");
     }
 }

@@ -1,0 +1,20 @@
+package TP_0_ICT207_KAMGA_MUKAM_CHARLES_24G2128.Exo_diapo_53;
+
+public class VoitureElectrique extends Voiture  {
+    // attribu specfique à une voiture electrique
+    private String typeChargeur;
+
+    //constructeur
+    public VoitureElectrique(String nom, int puissance, boolean estDemarre, double vitesse, String typeChargeur){
+        super(nom, puissance, estDemarre, vitesse);
+        this.typeChargeur = typeChargeur;
+    }
+    @Override // override icic c'est l,element qui indique au comîlateur de faire une verification sur la syntaxe
+    // de ma methode qu'on va ecrire en bas vue qu'on  s'apprete a ecraser le aficher de Voiture
+    public void afficher(){
+        // on appelle l'affichage de base :
+        super.afficher();
+        // on ajjoute notre modification :
+        System.out.printf("Type de chargeur = %s",typeChargeur);
+    }
+}

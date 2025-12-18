@@ -14,5 +14,6 @@ public class TestPoint {
         System.out.println(p1.distance(p2));
         p3.deplcer(-5,-2);
         p3.afficher();
+        System.out.println("\n");
     }
 }
