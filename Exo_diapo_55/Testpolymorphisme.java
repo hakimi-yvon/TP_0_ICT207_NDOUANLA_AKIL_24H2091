@@ -1,3 +1,5 @@
+//l'editeur met automatiqument cette ligne lorsque
+// je cree des class dans les packages du meme package superieur(TP_0_...2128)
 package TP_0_ICT207_KAMGA_MUKAM_CHARLES_24G2128.Exo_diapo_55;
 
 public class Testpolymorphisme {
@@ -13,5 +15,6 @@ public class Testpolymorphisme {
             v.seDeplacer();
             //ca va appleer respectivement la methode du train, de la voiture, et enin du bateau
         }
+        System.out.println("\n");
     }
 }
