@@ -11,7 +11,7 @@
 Ce projet contient une série d'exercices de programmation orientée objet en Java, organisés en différents dossiers correspondant aux diapositives du cours. Chaque exercice met en pratique des concepts spécifiques de la POO en Java.
 
 ## Structure du Projet
-=======
+
 # TP_0 : 
 ## Structure principale du TP : 
 ``` 
@@ -137,5 +137,4 @@ Pour compiler et exécuter les différents exercices, utilisez les commandes `ja
 ## Remarques
 - Assurez-vous d'avoir installé Java Development Kit (JDK) sur votre machine.
 - Les chemins des packages doivent être respectés pour une compilation correcte.
-=======
->>>>>>> parent of 2dfc7de (Update README with project details and author info)
+
