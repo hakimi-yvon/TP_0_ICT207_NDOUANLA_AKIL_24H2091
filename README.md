@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# TP 0 - Programmation Orientée Objet en Java
+# TP 0 - Programmation orientée objet en Java
 
 ## Informations Générales
 - **Auteur** : KAMGA MUKAM CHARLES
@@ -15,8 +14,6 @@ Ce projet contient une série d'exercices de programmation orientée objet en Ja
 =======
 # TP_0 : 
 ## Structure principale du TP : 
->>>>>>> parent of 2dfc7de (Update README with project details and author info)
-
 ``` 
 <<<<<<< HEAD
 TP_0_ICT207_KAMGA_MUKAM_CHARLES_24G2128
