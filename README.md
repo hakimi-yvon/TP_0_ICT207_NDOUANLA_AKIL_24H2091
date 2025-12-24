@@ -15,7 +15,6 @@ Ce projet contient une série d'exercices de programmation orientée objet en Ja
 # TP_0 : 
 ## Structure principale du TP : 
 ``` 
-<<<<<<< HEAD
 TP_0_ICT207_KAMGA_MUKAM_CHARLES_24G2128
 ├── Exo_diapo_22_24               #Pakage des POints
 │   ├── Point.java                #constructeur
@@ -71,4 +70,3 @@ Pour compiler et exécuter les différents exercices, utilisez les commandes `ja
 - Assurez-vous d'avoir installé Java Development Kit (JDK) sur votre machine.
 - Les chemins des packages doivent être respectés pour une compilation correcte.
 =======
->>>>>>> parent of 2dfc7de (Update README with project details and author info)
