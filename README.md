@@ -4,7 +4,7 @@
 - **Auteur** : KAMGA MUKAM CHARLES
 - **Numéro Étudiant** : 24G2128
 - **Matière** : ICT 207 - Développement Logiciel en Java
-- **Année Universitaire** : 2024-2025
+- **Année Universitaire** : 2025-2026
 - **Email** : charles.kamga@facsciences-uy1.cm
 
 ## Description du Projet
