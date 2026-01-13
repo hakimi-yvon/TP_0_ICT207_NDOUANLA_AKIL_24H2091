@@ -1,4 +1,4 @@
-package TP_0_ICT207_KAMGA_MUKAM_CHARLES_24G2128.Exo_diapo_56;
+package TP_0_ICT207_NDOUANLA_AKIL_24H2091.Exo_diapo_56;
 
 public class voitureElectrique extends Voiture{
     private String typeChargeur;
